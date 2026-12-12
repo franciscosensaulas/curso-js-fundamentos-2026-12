@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/exemplo02-eventos.css">
+</head>
+
+<body>
+    <form method="get" action="seila.php">
+
+        <div>
+            <!-- PROMPT: para options do select
+            options select  (html) para cada estado, valor deve ser a sigla do estado e o que é apresentado 
+            para o usuário o nome do estado por completo, gerar somente as options
+            -->
+            <label for="estado">Estado <span class="vermelho">*</span></label>
+            <select id="estado" required>
+                <!-- COLAR AQUI as options -->
+                <option value="" disabled selected></option>
+                <option value="AC">Acre</option>
+                <option value="AL">Alagoas</option>
+                <option value="AP">Amapá</option>
+                <option value="AM">Amazonas</option>
+                <option value="BA">Bahia</option>
+                <option value="CE">Ceará</option>
+                <option value="DF">Distrito Federal</option>
+                <option value="ES">Espírito Santo</option>
+                <option value="GO">Goiás</option>
+                <option value="MA">Maranhão</option>
+                <option value="MT">Mato Grosso</option>
+                <option value="MS">Mato Grosso do Sul</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="PA">Pará</option>
+                <option value="PB">Paraíba</option>
+                <option value="PR">Paraná</option>
+                <option value="PE">Pernambuco</option>
+                <option value="PI">Piauí</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="RN">Rio Grande do Norte</option>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="RO">Rondônia</option>
+                <option value="RR">Roraima</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="SP">São Paulo</option>
+                <option value="SE">Sergipe</option>
+                <option value="TO">Tocantins</option>
+            </select>
+        </div>
+        <div>
+            <label for="cidade">Cidade <span class="vermelho">*</span></label>
+            <input type="text" id="cidade" required>
+        </div>
+        <div>
+            <label for="bairro">Bairro <span class="vermelho">*</span></label>
+            <input type="text" id="bairro" required>
+        </div>
+        <div>
+            <label for="logradouro">Logradouro <span class="vermelho">*</span></label>
+            <input type="text" id="logradouro" required>
+        </div>
+        <div>
+            <label for="cep">CEP <span class="vermelho">*</span></label>
+            <input id="cep" minlength="9" maxlength="9" pattern="[0-9]{5}-[0-9]{3}" type="text" required
+                placeholder="Ex.: 89074-200" autofocus>
+            <button id="pesquisar" type="button">🔎</button>
+        </div>
+        <div>
+            <label for="numero">Número <span class="vermelho">*</span></label>
+            <input type="text" id="numero" required>
+        </div>
+        <div>
+            <label for="complemento">Complemento</label>
+            <textarea type="text" id="complemento"></textarea>
+        </div>
+        <button id="cadastrar" type="submit">Cadastrar</button>
+    </form>
+    <script src="assets/js/exemplo02-eventos.js"></script>
+</body>
+
+</html>

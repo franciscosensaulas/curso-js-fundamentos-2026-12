@@ -1,0 +1,149 @@
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #101c2c, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* Formulário */
+form {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Campos */
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #243b55;
+}
+
+.vermelho {
+    color: #e63946;
+}
+
+/* Inputs e select */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccd5df;
+    border-radius: 8px;
+    background-color: #f7f9fc;
+    font-family: inherit;
+    font-size: 14px;
+    color: #263445;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #16a6a1;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(22, 166, 161, 0.15);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* CEP e botão de pesquisa */
+#cep {
+    flex: 1;
+}
+
+#pesquisar {
+    background-color: #16a6a1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+#pesquisar:hover {
+    background-color: #11817d;
+    transform: scale(1.04);
+}
+
+/* Campo CEP com botão */
+form div:has(#cep) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+}
+
+form div:has(#cep) label {
+    grid-column: 1 / -1;
+}
+
+/* Campos que ocupam toda a largura */
+form div:has(#estado),
+form div:has(#logradouro),
+form div:has(#complemento) {
+    grid-column: 1 / -1;
+}
+
+/* Botão cadastrar */
+form>button[type="submit"] {
+    grid-column: 1 / -1;
+    padding: 14px;
+    background-color: #243b55;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form>button[type="submit"]:hover {
+    background-color: #16a6a1;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(22, 166, 161, 0.25);
+}
+
+/* Responsividade */
+@media (max-width: 550px) {
+    form {
+        grid-template-columns: 1fr;
+        padding: 25px 20px;
+    }
+
+    form div,
+    form div:has(#estado),
+    form div:has(#logradouro),
+    form div:has(#complemento) {
+        grid-column: 1;
+    }
+}

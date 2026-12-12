@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/exemplo01-seletores.css">
+</head>
+<body>
+    <div>
+        <label for="numero1">Número 1</label>
+        <input id="numero1" class="campos" type="number">
+    </div>
+
+    <div>
+        <label for="numero2">Número 2</label>
+        <input id="numero2" class="campos" type="number">
+    </div>
+    
+    <!-- Primeira span é dos jogos -->
+    <span></span>
+    <span>Span que não será modificada</span>
+
+    <button onclick="calcularSeletorId()">Calcular utilizando seletor por Id</button>
+    <button onclick="calcularSeletorClasse()">Calcular utilizando seletor por classe</button>
+    <button id="botao-proibido" onclick="modificarSpanProibidaSeletorTag()">Seletor por tag</button>
+    <button onclick="exemploQuerySelector()">Seletor por query</button>
+    <button onclick="exemploQuerySelectorAll()">Limpar utilizando seletor por query all</button>
+
+    <script src="assets/js/exemplo01-seletores.js"></script>
+</body>
+</html>
