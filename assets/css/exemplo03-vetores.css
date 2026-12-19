@@ -1,0 +1,196 @@
+/* ================================
+   CONFIGURAÇÕES GERAIS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    min-height: 100vh;
+    padding: 50px 20px;
+    color: #263449;
+}
+
+/* ================================
+   BOTÕES
+================================ */
+
+button {
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 5px;
+    box-shadow: 0 3px 8px rgba(37, 99, 235, 0.2);
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.3);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* ================================
+   BOTÕES DE EXEMPLOS
+================================ */
+
+body>button {
+    background: #334155;
+}
+
+body>button:hover {
+    background: #1e293b;
+}
+
+/* ================================
+   DIVISOR
+================================ */
+
+hr {
+    border: none;
+    height: 2px;
+    background: #cbd5e1;
+    margin: 35px auto;
+    max-width: 700px;
+}
+
+/* ================================
+   TÍTULO
+================================ */
+
+h2 {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* ================================
+   ÁREA DE TAREFAS
+================================ */
+
+body>div {
+    max-width: 600px;
+    margin: 15px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+/* ================================
+   LABELS
+================================ */
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+/* ================================
+   CAMPO DE TEXTO
+================================ */
+
+input,
+textarea {
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #334155;
+    background: #f8fafc;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ================================
+   CAMPO DE TAREFAS
+================================ */
+
+textarea {
+    min-height: 180px;
+    resize: vertical;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+/* ================================
+   BOTÃO ADICIONAR
+================================ */
+
+#botao-adicionar {
+    width: 100%;
+    margin: 12px 0 0;
+    background: #16a34a;
+}
+
+#botao-adicionar:hover {
+    background: #15803d;
+}
+
+/* ================================
+   BOTÃO LIMPAR
+================================ */
+
+#botao-limpar-tarefas {
+    width: 100%;
+    margin: 0;
+    background: #dc2626;
+}
+
+#botao-limpar-tarefas:hover {
+    background: #b91c1c;
+}
+
+/* ================================
+   RESPONSIVIDADE
+================================ */
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    body>button {
+        width: 100%;
+        margin: 6px 0;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    body>div {
+        padding: 15px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
